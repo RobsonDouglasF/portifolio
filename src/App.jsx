@@ -74,7 +74,7 @@ function App() {
         </div>
         <div className="border border-gray-300 py-1 px-2 rounded-md text-xs font-semibold shadow cursor-pointer hover:border-gray-500">
           <a
-            href="./public/Curriculo2026.pdf"
+            href="/Curriculo2026.pdf"
             download="Curriculo2026.pdf"
             className="flex items-center gap-1 cursor-pointer"
           >
