@@ -1,16 +1,25 @@
-# React + Vite
+# Portfólio — Robson Douglas Freitas Junior
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Portfólio pessoal para apresentar meus projetos, minha trajetória e as tecnologias que venho estudando e utilizando no desenvolvimento web.
 
-Currently, two official plugins are available:
+🔗 **Acesse o portfólio:** [https://portifolio-delta-three-74.vercel.app/](https://portifolio-delta-three-74.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Sobre o projeto
 
-## React Compiler
+Este site reúne projetos desenvolvidos durante minha jornada de aprendizado e transição de carreira da Logística para o Desenvolvimento de Software. A página apresenta informações sobre mim, tecnologias que utilizo e trabalhos que podem ser explorados com links para seus repositórios ou demonstrações.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tecnologias
 
-## Expanding the Oxlint configuration
+- React
+- JavaScript
+- Vite
+- Tailwind CSS
+- HTML5
+- CSS3
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Executar localmente
+
+1. Clone o repositório:
+
+   ```bash
+   git clone https://github.com/RobsonDouglasF/portifolio.git
